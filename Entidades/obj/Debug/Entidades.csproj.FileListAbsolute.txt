@@ -1,0 +1,6 @@
+C:\Users\Asus\Documents\Visual Studio 2017\Globo\Entidades\bin\Debug\Entidades.dll
+C:\Users\Asus\Documents\Visual Studio 2017\Globo\Entidades\bin\Debug\Entidades.pdb
+C:\Users\Asus\Documents\Visual Studio 2017\Globo\Entidades\obj\Debug\Entidades.csproj.AssemblyReference.cache
+C:\Users\Asus\Documents\Visual Studio 2017\Globo\Entidades\obj\Debug\Entidades.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Documents\Visual Studio 2017\Globo\Entidades\obj\Debug\Entidades.dll
+C:\Users\Asus\Documents\Visual Studio 2017\Globo\Entidades\obj\Debug\Entidades.pdb

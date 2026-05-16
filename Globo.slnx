@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Datos/Datos.csproj" Id="91dc3907-f102-4716-9a42-58813dec0c59" />
+  <Project Path="Entidades/Entidades.csproj" Id="9c4b4f1b-61b8-4d48-b723-2c0eb73cbfd8" />
+  <Project Path="Globo/Globo.csproj" Id="66a8a504-e93a-4638-ae11-aa0be9974b8e" />
+  <Project Path="Negocio/Negocio.csproj" Id="ef8d36d1-06f8-4472-b1e1-405678d27b7b" />
+  <Project Path="SetupGlobo/SetupGlobo.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>
